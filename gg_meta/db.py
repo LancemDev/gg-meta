@@ -39,6 +39,24 @@ def session(*, read_only: bool = True, path: str | None = None) -> Iterator[Any]
         conn.close()
 
 
+def _plain(value: Any) -> Any:
+    """Convert Relate graph values into plain JSON-able structures."""
+    if isinstance(value, relate.Node):
+        return {"_labels": list(value.labels), **_plain(dict(value.properties))}
+    if isinstance(value, relate.Relationship):
+        return {"_type": value.type, **_plain(dict(value.properties))}
+    if isinstance(value, relate.Path):
+        return {
+            "nodes": [_plain(n) for n in value.nodes],
+            "relationships": [_plain(r) for r in value.relationships],
+        }
+    if isinstance(value, list):
+        return [_plain(v) for v in value]
+    if isinstance(value, dict):
+        return {k: _plain(v) for k, v in value.items()}
+    return value
+
+
 def query(
     cypher: str,
     params: dict[str, Any] | None = None,
@@ -46,10 +64,10 @@ def query(
     read_only: bool = True,
     path: str | None = None,
 ) -> list[dict[str, Any]]:
-    """Run one Cypher statement; return rows as plain dicts."""
+    """Run one Cypher statement; return rows as plain dicts (graph values flattened)."""
     with session(read_only=read_only, path=path) as conn:
         cursor = conn.execute(cypher, params or {})
-        return [dict(row) for row in cursor.fetchall()]
+        return [_plain(dict(row)) for row in cursor.fetchall()]
 
 
 def scalar(
