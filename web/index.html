@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>gg-meta — GeoGuessr meta learning</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>gg-meta</h1>
+    <p class="tag">GeoGuessr meta learning on <strong>Relate</strong> (embedded graph DB). Standalone.</p>
+    <p class="scope" id="scope">Loading scope…</p>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button data-tab="map" class="active" role="tab">1 · Map</button>
+    <button data-tab="filter" role="tab">2 · Filter</button>
+    <button data-tab="quiz" role="tab">3 · Quiz</button>
+    <button data-tab="chat" role="tab">4 · Chatbot</button>
+  </nav>
+
+  <main>
+    <!-- MODE 1: MAP -->
+    <section id="tab-map" class="tab active">
+      <h2>Map explorer</h2>
+      <p class="hint">Pick a country → metas + languages. Zoom in to a region → region-unique metas. (Geographic tiles/GeoJSON pending; region zoom via graph.)</p>
+      <div id="map-countries" class="countries"></div>
+      <div id="map-detail" class="panel"></div>
+    </section>
+
+    <!-- MODE 2: FILTER -->
+    <section id="tab-filter" class="tab">
+      <h2>Filter</h2>
+      <form id="filter-form" class="grid">
+        <label>Country <input name="country" placeholder="BR / IN / KE / IT / AU" /></label>
+        <label>Region id <input name="region" placeholder="IN-KA" /></label>
+        <label>Meta type <input name="type" placeholder="bollard / road_sign / language / road" /></label>
+        <label>Reliability
+          <select name="reliability"><option value="">any</option><option>high</option><option>medium</option><option>low</option></select>
+        </label>
+        <label>Min confidence <input name="min_confidence" type="number" step="0.05" min="0" max="1" /></label>
+        <label>Verified
+          <select name="verified"><option value="">any</option><option value="true">true</option><option value="false">false</option></select>
+        </label>
+        <label>Text <input name="q" placeholder="keyword" /></label>
+        <label>Lat <input name="lat" type="number" step="any" /></label>
+        <label>Long <input name="long" type="number" step="any" /></label>
+        <label>Radius (m) <input name="radius_m" type="number" step="any" /></label>
+        <label>BBox <input name="bbox" placeholder="minLat,minLong,maxLat,maxLong" /></label>
+        <button type="submit">Apply filters</button>
+      </form>
+      <div id="filter-results" class="panel"></div>
+    </section>
+
+    <!-- MODE 3: QUIZ -->
+    <section id="tab-quiz" class="tab">
+      <h2>Quiz</h2>
+      <p class="hint">A still image + meta clues → type the country. Autocomplete avoids misspelling. <span id="quiz-note"></span></p>
+      <div id="quiz-question" class="panel"></div>
+      <form id="quiz-form" class="grid">
+        <label>Your answer
+          <input id="quiz-answer" list="country-list" autocomplete="off" placeholder="Start typing…" />
+          <datalist id="country-list"></datalist>
+        </label>
+        <button type="submit">Check</button>
+      </form>
+      <div id="quiz-result" class="panel"></div>
+      <div id="quiz-autocomplete" class="panel small"></div>
+    </section>
+
+    <!-- MODE 4: CHATBOT -->
+    <section id="tab-chat" class="tab">
+      <h2>Chatbot</h2>
+      <p class="hint">Describe what you're looking for → ranked, <em>specific</em> answers (country · region · around city). Honest scope + confidence; nothing invented.</p>
+      <form id="chat-form" class="grid">
+        <label>Describe <textarea id="chat-query" rows="3" placeholder="e.g. kannada script signs / left hand driving / what makes italian unique"></textarea></label>
+        <button type="submit">Ask</button>
+      </form>
+      <div id="chat-result" class="panel"></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Early scaffold. Starter data is curated + <code>verified=false</code>; not guaranteed-complete. Images are links to files, not stored in the graph. See repo README.</small>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
