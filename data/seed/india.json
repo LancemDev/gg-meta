@@ -1,0 +1,57 @@
+{
+  "country": {
+    "id": "IN",
+    "iso": "IN",
+    "name": "India",
+    "featured": true,
+    "drivingSide": "left",
+    "adminRegionTerm": "state",
+    "aliases": ["Bharat", "IND", "Republic of India"],
+    "coverageStatus": "has_streetview",
+    "coverageVerified": false,
+    "coverageSource": "needs verification against current Google Street View / GeoGuessr coverage; region-level gaps",
+    "verifiedAt": null,
+    "summary": "Drives on the LEFT. Many official languages + regional languages + multiple scripts (Devanagari, Bengali, Tamil, Telugu, Kannada, Malayalam, Gujarati, Gurmukhi, Odia, Nastaliq, Latin...). Extensive but uneven coverage; not one language/script nationwide."
+  },
+  "regions": [
+    { "id": "IN-KA", "name": "Karnataka", "type": "state", "countryIso": "IN", "lat": 12.97, "long": 77.59, "aliases": ["KA"], "verified": false, "notes": "Kannada; Bangalore/Bengaluru." },
+    { "id": "IN-KL", "name": "Kerala", "type": "state", "countryIso": "IN", "lat": 8.52, "long": 76.94, "aliases": ["KL"], "verified": false, "notes": "Malayalam." },
+    { "id": "IN-TN", "name": "Tamil Nadu", "type": "state", "countryIso": "IN", "lat": 13.08, "long": 80.27, "aliases": ["TN"], "verified": false, "notes": "Tamil." },
+    { "id": "IN-MH", "name": "Maharashtra", "type": "state", "countryIso": "IN", "lat": 19.08, "long": 72.88, "aliases": ["MH"], "verified": false, "notes": "Marathi." },
+    { "id": "IN-WB", "name": "West Bengal", "type": "state", "countryIso": "IN", "lat": 22.57, "long": 88.36, "aliases": ["WB"], "verified": false, "notes": "Bengali." }
+  ],
+  "languages": [
+    { "id": "lang-hindi", "name": "Hindi", "family": "Indo-Aryan", "script": "Devanagari", "distinctiveFeatures": ["Devanagari script"], "similarTo": ["Marathi", "Nepali"], "contrastsWith": ["English"], "scope": "national", "verified": false, "source": "starter-example; verify" },
+    { "id": "lang-english-india", "name": "English (India)", "family": "Germanic", "script": "Latin", "distinctiveFeatures": ["official; signage alongside regional scripts"], "similarTo": ["English"], "contrastsWith": [], "scope": "national", "verified": false, "source": "starter-example; verify" },
+    { "id": "lang-kannada", "name": "Kannada", "family": "Dravidian", "script": "Kannada", "distinctiveFeatures": ["Kannada script"], "similarTo": [], "contrastsWith": ["Tamil", "Telugu"], "scope": "regional", "verified": false, "source": "starter-example; verify" },
+    { "id": "lang-tamil", "name": "Tamil", "family": "Dravidian", "script": "Tamil", "distinctiveFeatures": ["Tamil script"], "similarTo": [], "contrastsWith": ["Kannada", "Telugu"], "scope": "regional", "verified": false, "source": "starter-example; verify" },
+    { "id": "lang-bengali", "name": "Bengali", "family": "Indo-Aryan", "script": "Bengali", "distinctiveFeatures": ["Bengali script"], "similarTo": ["Assamese"], "contrastsWith": ["Hindi"], "scope": "regional", "verified": false, "source": "starter-example; verify" }
+  ],
+  "metas": [
+    {
+      "id": "in-driving-left",
+      "type": "road",
+      "title": "Drives on the LEFT",
+      "description": "Traffic drives on the left. Strong country cue but shared with Kenya/Australia/etc; not unique within India.",
+      "reliability": "high", "confidence": 0.9, "verified": false, "source": "starter-example; verify",
+      "tags": ["driving-side", "road"], "appliesIn": ["IN"], "indicates": ["IN"], "images": []
+    },
+    {
+      "id": "in-language-scripts",
+      "type": "language",
+      "title": "Many languages + scripts; not one national script",
+      "description": "Signs appear in regional scripts (Kannada, Tamil, Telugu, Bengali, Malayalam, Gujarati, Gurmukhi, Odia, Nastaliq...) + Devanagari + Latin English. Script/region cue, not just country.",
+      "reliability": "high", "confidence": 0.8, "verified": false, "source": "starter-example; verify",
+      "tags": ["language", "script"], "appliesIn": ["IN"], "indicates": ["IN"], "images": []
+    },
+    {
+      "id": "in-kn-karnataka",
+      "type": "language",
+      "title": "Kannada script (Karnataka)",
+      "description": "Kannada script on signs in Karnataka. Region-unique language cue; verify.",
+      "reliability": "medium", "confidence": 0.6, "verified": false, "source": "starter-example; verify",
+      "tags": ["language", "kannada", "script"], "appliesIn": ["IN-KA"], "indicates": ["IN-KA", "IN"], "images": []
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,44 @@
+{
+  "country": {
+    "id": "KE",
+    "iso": "KE",
+    "name": "Kenya",
+    "featured": true,
+    "drivingSide": "left",
+    "adminRegionTerm": "county",
+    "aliases": ["KE", "Republic of Kenya"],
+    "coverageStatus": "has_streetview",
+    "coverageVerified": false,
+    "coverageSource": "needs verification against current Google Street View / GeoGuessr coverage; not uniform",
+    "verifiedAt": null,
+    "summary": "Drives on the LEFT. Official English + Swahili; Latin script. Counties. Has Street View in many areas but not complete."
+  },
+  "regions": [
+    { "id": "KE-NAI", "name": "Nairobi", "type": "county", "countryIso": "KE", "lat": -1.29, "long": 36.82, "aliases": ["Nairobi County"], "verified": false },
+    { "id": "KE-NKO", "name": "Nakuru", "type": "county", "countryIso": "KE", "lat": -0.30, "long": 36.08, "aliases": [], "verified": false },
+    { "id": "KE-MOM", "name": "Mombasa", "type": "county", "countryIso": "KE", "lat": -4.04, "long": 39.67, "aliases": [], "verified": false }
+  ],
+  "languages": [
+    { "id": "lang-swahili", "name": "Swahili", "family": "Bantu", "script": "Latin", "distinctiveFeatures": ["official; widespread"], "similarTo": [], "contrastsWith": [], "scope": "national", "verified": false, "source": "starter-example; verify" },
+    { "id": "lang-english-kenya", "name": "English (Kenya)", "family": "Germanic", "script": "Latin", "distinctiveFeatures": ["official; signage"], "similarTo": ["English"], "contrastsWith": [], "scope": "national", "verified": false, "source": "starter-example; verify" }
+  ],
+  "metas": [
+    {
+      "id": "ke-driving-left",
+      "type": "road",
+      "title": "Drives on the LEFT",
+      "description": "Left-hand traffic. Shared with India/Australia; not unique.",
+      "reliability": "high", "confidence": 0.9, "verified": false, "source": "starter-example; verify",
+      "tags": ["driving-side", "road"], "appliesIn": ["KE"], "indicates": ["KE"], "images": []
+    },
+    {
+      "id": "ke-language-english-swahili",
+      "type": "language",
+      "title": "English + Swahili, Latin script",
+      "description": "Official English + Swahili on signs; Latin script. Verify regional variation.",
+      "reliability": "high", "confidence": 0.8, "verified": false, "source": "starter-example; verify",
+      "tags": ["language"], "appliesIn": ["KE"], "indicates": ["KE"], "images": []
+    }
+  ],
+  "images": []
+}

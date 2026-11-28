@@ -1,0 +1,44 @@
+{
+  "country": {
+    "id": "AU",
+    "iso": "AU",
+    "name": "Australia",
+    "featured": true,
+    "drivingSide": "left",
+    "adminRegionTerm": "state",
+    "aliases": ["AU", "Commonwealth of Australia"],
+    "coverageStatus": "has_streetview",
+    "coverageVerified": false,
+    "coverageSource": "needs verification against current Google Street View / GeoGuessr coverage; urban bias",
+    "verifiedAt": null,
+    "summary": "Drives on the LEFT. English; Latin script. States/territories. Extensive urban coverage; outback sparser. Indigenous languages exist."
+  },
+  "regions": [
+    { "id": "AU-NSW", "name": "New South Wales", "type": "state", "countryIso": "AU", "lat": -33.87, "long": 151.21, "aliases": ["NSW", "Sydney"], "verified": false },
+    { "id": "AU-VIC", "name": "Victoria", "type": "state", "countryIso": "AU", "lat": -37.81, "long": 144.96, "aliases": ["VIC", "Melbourne"], "verified": false },
+    { "id": "AU-QLD", "name": "Queensland", "type": "state", "countryIso": "AU", "lat": -27.47, "long": 153.03, "aliases": ["QLD", "Brisbane"], "verified": false },
+    { "id": "AU-WA", "name": "Western Australia", "type": "state", "countryIso": "AU", "lat": -31.95, "long": 115.86, "aliases": ["WA", "Perth"], "verified": false }
+  ],
+  "languages": [
+    { "id": "lang-english-australia", "name": "English (Australia)", "family": "Germanic", "script": "Latin", "distinctiveFeatures": ["official; Australian spelling/usage"], "similarTo": ["English (UK)", "English (US)"], "contrastsWith": [], "scope": "national", "verified": false, "source": "starter-example; verify" }
+  ],
+  "metas": [
+    {
+      "id": "au-driving-left",
+      "type": "road",
+      "title": "Drives on the LEFT",
+      "description": "Left-hand traffic. Shared with India/Kenya; not unique.",
+      "reliability": "high", "confidence": 0.9, "verified": false, "source": "starter-example; verify",
+      "tags": ["driving-side", "road"], "appliesIn": ["AU"], "indicates": ["AU"], "images": []
+    },
+    {
+      "id": "au-language-english",
+      "type": "language",
+      "title": "English, Latin script",
+      "description": "English on signs; Latin script; Australian usage. Not unique vs other English-speaking countries; note it doesn't separate from other left-driving English countries.",
+      "reliability": "high", "confidence": 0.8, "verified": false, "source": "starter-example; verify",
+      "tags": ["language", "english"], "appliesIn": ["AU"], "indicates": ["AU"], "images": []
+    }
+  ],
+  "images": []
+}

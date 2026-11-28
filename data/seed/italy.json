@@ -1,0 +1,43 @@
+{
+  "country": {
+    "id": "IT",
+    "iso": "IT",
+    "name": "Italy",
+    "featured": true,
+    "drivingSide": "right",
+    "adminRegionTerm": "region",
+    "aliases": ["Italia", "IT", "Repubblica Italiana"],
+    "coverageStatus": "has_streetview",
+    "coverageVerified": false,
+    "coverageSource": "needs verification against current Google Street View / GeoGuessr coverage",
+    "verifiedAt": null,
+    "summary": "Italian; Latin script; drives on the right. Extensive coverage; regional dialects exist but national signs are Italian."
+  },
+  "regions": [
+    { "id": "IT-LOM", "name": "Lombardy", "type": "region", "countryIso": "IT", "lat": 45.47, "long": 9.19, "aliases": ["Lombardia", "Milan"], "verified": false },
+    { "id": "IT-LAZ", "name": "Lazio", "type": "region", "countryIso": "IT", "lat": 41.90, "long": 12.50, "aliases": ["Rome", "Roma"], "verified": false },
+    { "id": "IT-SIC", "name": "Sicily", "type": "region", "countryIso": "IT", "lat": 37.60, "long": 14.02, "aliases": ["Sicilia"], "verified": false }
+  ],
+  "languages": [
+    { "id": "lang-italian", "name": "Italian", "family": "Romance", "script": "Latin", "distinctiveFeatures": ["Latin script", "regional dialects"], "similarTo": ["Spanish", "French", "Romanian"], "contrastsWith": ["Spanish"], "scope": "national", "verified": false, "source": "starter-example; verify" }
+  ],
+  "metas": [
+    {
+      "id": "it-language-italian",
+      "type": "language",
+      "title": "Italian-language signage",
+      "description": "Italian on signs; Latin script. Strong country cue; regional dialects don't change official signs.",
+      "reliability": "high", "confidence": 0.9, "verified": false, "source": "starter-example; verify",
+      "tags": ["language", "italian"], "appliesIn": ["IT"], "indicates": ["IT"], "images": []
+    },
+    {
+      "id": "it-driving-right",
+      "type": "road",
+      "title": "Drives on the right",
+      "description": "Right-hand traffic.",
+      "reliability": "high", "confidence": 0.9, "verified": false, "source": "starter-example; verify",
+      "tags": ["driving-side", "road"], "appliesIn": ["IT"], "indicates": ["IT"], "images": []
+    }
+  ],
+  "images": []
+}

@@ -1,0 +1,64 @@
+{
+  "country": {
+    "id": "BR",
+    "iso": "BR",
+    "name": "Brazil",
+    "featured": true,
+    "drivingSide": "right",
+    "adminRegionTerm": "state",
+    "aliases": ["Brasil", "BRA", "Federative Republic of Brazil", "Br"],
+    "coverageStatus": "has_streetview",
+    "coverageVerified": false,
+    "coverageSource": "needs verification against current Google Street View / GeoGuessr coverage",
+    "verifiedAt": null,
+    "summary": "Portuguese-speaking; Latin script; drives on the right. Extensive but not uniform Street View coverage."
+  },
+  "regions": [
+    { "id": "BR-SP", "name": "São Paulo", "type": "state", "countryIso": "BR", "lat": -23.55, "long": -46.63, "aliases": ["Sao Paulo", "SP"], "verified": false },
+    { "id": "BR-RJ", "name": "Rio de Janeiro", "type": "state", "countryIso": "BR", "lat": -22.91, "long": -43.17, "aliases": ["RJ", "Rio"], "verified": false },
+    { "id": "BR-BA", "name": "Bahia", "type": "state", "countryIso": "BR", "lat": -12.97, "long": -38.51, "aliases": ["BA"], "verified": false },
+    { "id": "BR-MG", "name": "Minas Gerais", "type": "state", "countryIso": "BR", "lat": -19.92, "long": -43.94, "aliases": ["MG"], "verified": false }
+  ],
+  "languages": [
+    {
+      "id": "lang-portuguese-brazil",
+      "name": "Portuguese (Brazilian)",
+      "family": "Romance",
+      "script": "Latin",
+      "distinctiveFeatures": ["nasal vowels", "no distinct future subjunctive in common speech", "vos vs você variation regionally"],
+      "similarTo": ["Portuguese (European)", "Spanish", "Galician"],
+      "contrastsWith": ["Spanish"],
+      "scope": "national",
+      "verified": false,
+      "source": "starter-example; verify"
+    }
+  ],
+  "metas": [
+    {
+      "id": "br-language-portuguese",
+      "type": "language",
+      "title": "Portuguese-language signage",
+      "description": "Signs, shop names, and road markings in Portuguese; Latin script. Strong country-level cue but does not distinguish within Brazil.",
+      "reliability": "high", "confidence": 0.9, "verified": false, "source": "starter-example; verify",
+      "tags": ["language", "portuguese", "latin-script"],
+      "appliesIn": ["BR"], "indicates": ["BR"], "images": []
+    },
+    {
+      "id": "br-driving-right",
+      "type": "road",
+      "title": "Drives on the right",
+      "description": "Traffic drives on the right; road markings/camera layouts reflect right-hand traffic.",
+      "reliability": "high", "confidence": 0.9, "verified": false, "source": "starter-example; verify",
+      "tags": ["driving-side", "road"], "appliesIn": ["BR"], "indicates": ["BR"], "images": []
+    },
+    {
+      "id": "br-sp-cityscape",
+      "type": "region",
+      "title": "São Paulo urban patterns",
+      "description": "Dense urban coverage; many tall buildings; distinctive street signage in São Paulo. Region-unique example; verify.",
+      "reliability": "low", "confidence": 0.4, "verified": false, "source": "starter-example; verify",
+      "tags": ["region", "urban"], "appliesIn": ["BR-SP"], "indicates": ["BR-SP", "BR"], "images": []
+    }
+  ],
+  "images": []
+}
