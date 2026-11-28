@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# uv
+uv.lock.tmp
+
+# environment / secrets
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (optional frontend tooling)
+node_modules/
+
+# Relate scratch / temp stores (the committed store is data/gg-meta.rl)
+*.rl-wal
+*.rl-shm
+data/**/*.rl.tmp
+.tmp/
+/tmp/
+
+# generated image caches
+images/.cache/
+web/dist/
+
+# NOTE: data/gg-meta.rl (persistent Relate store) and images/ are intentionally committed.
